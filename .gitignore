@@ -1,0 +1,74 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Distribution / packaging
+build/
+dist/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# -------------------------
+# FastAPI / Uvicorn
+# -------------------------
+# Uvicorn / Gunicorn logs
+*.log
+
+# -------------------------
+# MongoDB / Database
+# -------------------------
+# Local MongoDB data folder (if running local DB)
+data/
+dump/
+
+# -------------------------
+# Environment variables
+# -------------------------
+.env
+.env.*
+*.env
+
+# -------------------------
+# IDE / Editor
+# -------------------------
+# VSCode
+.vscode/
+.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# -------------------------
+# OS generated
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Testing
+# -------------------------
+.coverage
+htmlcov/
+pytest_cache/
+service-account.json
